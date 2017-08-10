@@ -1,5 +1,5 @@
-### 2017/08/08
-LABELING
+### 2017/08/07
+How to label Dataset 2:
 * Unpack the gz files from origin.
 * Rename the sub folders.
 * In each sub folder create 'bro' folder and move there all logs.
