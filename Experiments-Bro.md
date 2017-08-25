@@ -22,3 +22,9 @@
 * good detect: 10712 0.98709915223
 * bad detect: 140 0.01290084777
 * All connection: 10852
+
+## Experiments 2017/08/25
+All normal: 46387
+is not valid 36266
+All malwares: 8313
+is not valid 218058
